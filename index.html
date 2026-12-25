@@ -129,6 +129,28 @@
         <button id="notyet">Abhi nahi</button>
         <button id="close-dialog" class="hidden">Close</button>
     </div>
+    <audio id="background-music" src="song.mp3" loop></audio>
+
+<button id="music-button">Play music</button>
+
+<script>
+  const music = document.getElementById("background-music");
+  const button = document.getElementById("music-button");
+
+  button.addEventListener("click", async () => {
+    if (music.paused) {
+      try {
+        await music.play();
+        button.textContent = "Pause music";
+      } catch (error) {
+        button.textContent = "Tap to play music";
+      }
+    } else {
+      music.pause();
+      button.textContent = "Play music";
+    }
+  });
+</script>
     <script src="script.js"></script>
 
 </body>
