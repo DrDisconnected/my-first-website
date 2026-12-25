@@ -418,6 +418,15 @@ button:hover {
   }
 }
 
+#music-button {
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  z-index: 20;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
 /* ---------- keep this last ---------- */
 .hidden {
   display: none;
