@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600&display=swap"
+        rel="stylesheet">
+    <title> A special surprise!! </title>
+</head>
+
+<body>
+    <div class="welcome-screen">
+        <h1>Hello My Favourite Human </h1>
+        <p> See, i know that aapki beauty is highly ethereal than this creation,
+            but i prefer to give u this gift as this is what i can give and make for a piece of art like you.
+        </p>
+    </div>
+    <div id="surprise-section" class="hidden">
+        <div class="question-box">
+            <h2> but wait...... </h2>
+            <p> I have something that i have to show you </p>
+            <p> ( I learned to code HTML, CSS and javascript for your pretty smile my princess ) </p>
+            <p> Before moving, tell me </p>
+            <p> <b> are u my bestestestestttttt freinds everrrrrr ??? </b> </p>
+            <div class="option">
+                <button id="yes"> ofcourse </button>
+                <button id="no"> nope </button>
+            </div>
+        </div>
+        <p id="answer" class="hidden"><b> yyyaaayyy, the was very soothing!
+                <br>u know that any amount of compliments that i give you is less for u
+                <br>so, i would just like to thank u for staying together with me this year too
+                <br>har saal whi lambe chaude paragraph bhejna ab purana ho gaya
+                <br>ab since meko coding aai hai something should be made for u too
+                <br>so here i am making something.</b><br><br>
+            <button id="final-button"> Tap to bloom into the new year 🌷 </button>
+        </p>
+
+    </div>
+    <button id="surprise-button"> Click here for the surprise </button>
+
+    <div class="butterfly hidden">
+        <svg viewBox="0 0 32 24" width="72" height="54" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <g class="Left-Wing">
+                <!-- Upper left wing outline -->
+                <path fill="#29272b" d="
+                    M15 8 H13 V6 H11 V4 H8 V2 H4 V4 H2 V8
+                    H3 V12 H5 V14 H13 V12 H15 Z" />
+
+                <!-- Upper left wing colour -->
+                <path fill="#ed5b9e" d="
+                    M14 8 H12 V6 H10 V4 H7 V3 H5 V5 H4 V9
+                    H5 V12 H13 V10 H14 Z" />
+
+                <!-- Upper left wing highlight -->
+                <path fill="#f49ac5" d="
+                    M7 5 H10 V7 H12 V9 H13 V11 H7 Z" />
+
+                <!-- Lower left wing outline -->
+                <path fill="#29272b" d="
+                    M5 12 H14 V15 H13 V19 H11 V21 H7 V20
+                    H5 V18 H4 V14 H5 Z" />
+
+                <!-- Lower left wing colour -->
+                <path fill="#ed5b9e" d="
+                    M6 13 H13 V16 H12 V19 H10 V20 H7
+                    V18 H6 V16 Z" />
+
+                <!-- Lower left wing highlight -->
+                <path fill="#f7b8d8" d="
+                    M7 14 H13 V16 H11 V18 H8 V19 H7 Z" />
+            </g>
+            <!-- Mirror both wings to create the right side -->
+            <g transform="translate(32 0) scale(-1 1)">
+                <g class="Right-Wing">
+                    <path fill="#29272b" d="
+                        M15 8 H13 V6 H11 V4 H8 V2 H4 V4 H2 V8
+                        H3 V12 H5 V14 H13 V12 H15 Z" />
+                    <path fill="#ed5b9e" d="
+                        M14 8 H12 V6 H10 V4 H7 V3 H5 V5 H4 V9
+                        H5 V12 H13 V10 H14 Z" />
+                    <path fill="#f49ac5" d="
+                        M7 5 H10 V7 H12 V9 H13 V11 H7 Z" />
+                    <path fill="#29272b" d="
+                        M5 12 H14 V15 H13 V19 H11 V21 H7 V20
+                        H5 V18 H4 V14 H5 Z" />
+                    <path fill="#ed5b9e" d="
+                        M6 13 H13 V16 H12 V19 H10 V20 H7
+                        V18 H6 V16 Z" />
+                    <path fill="#f7b8d8" d="
+                        M7 14 H13 V16 H11 V18 H8 V19 H7 Z" />
+                </g>
+            </g>
+
+            <!-- Body -->
+            <rect x="15" y="8" width="2" height="8" fill="#ffd6e7" />
+            <rect x="15" y="10" width="2" height="1" fill="#ed5b9e" />
+
+        </svg>
+        <span class="dust"></span>
+        <span class="dust"></span>
+        <span class="dust"></span>
+
+    </div>
+    <div id="pollen" class="hidden"></div>
+    <img id="plant" class="hidden" alt="Sakura plant in bloom">
+    <p id="wish" class="hidden">
+        i know your exams are still going on and i wish you luck too!
+        this is a small surprise for you.
+        like this i hope our freindship keeps growing. Happy New Year jj! 🌸 Tap the little flowers.
+    </p>
+    <div id="spots" class="hidden">
+        <button class="spot" aria-label="Flower 1"
+            data-memory="aap jab mere haathon pe drawing banate the. gurll, i melted from the inside🫠🫠🫠"></button>
+        <button class="spot" aria-label="Flower 2"
+            data-memory="remember the first time i wished u birthday like a thousand times just to gain some attention."></button>
+        <button class="spot" aria-label="Flower 3" data-memory="The way we share tea with just that eyesight"></button>
+        <button class="spot" aria-label="Flower 4" data-memory="pani piya?"></button>
+    </div>
+
+    <p id="memory" class="hidden"></p>
+    <button id="replay" class="hidden">Watch again 🔁</button>
+    <div id="dialog" class="hidden">
+        <p id="dialog-text">pani piya? 💧</p>
+        <button id="drank">haaa</button>
+        <button id="notyet">Abhi nahi</button>
+        <button id="close-dialog" class="hidden">Close</button>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
