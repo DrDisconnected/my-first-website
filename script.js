@@ -12,7 +12,7 @@ const plant = document.querySelector("#plant");
 const wish = document.querySelector("#wish");
 const spots = document.querySelector("#spots");
 const memory = document.querySelector("#memory");
-const music = new Audio("music.mp3");
+const music = new Audio("song.mp3");
 const replay = document.querySelector("#replay");
 const dialog = document.querySelector("#dialog");
 const dialogText = document.querySelector("#dialog-text");
@@ -229,3 +229,19 @@ function makepetal() {
     petal.remove(); // clean up
   }, 8000);
 }
+
+const musicButton = document.querySelector("#music-button");
+
+musicButton.addEventListener("click", function () {
+  if (music.paused) {
+    music.play();
+    musicButton.textContent = "Pause music";
+  } else {
+    music.pause();
+    musicButton.textContent = "Play music";
+  }
+});
+
+surpriseButton.addEventListener("click", function () {
+  musicButton.textContent = "Pause music";
+});
